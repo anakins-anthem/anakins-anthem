@@ -17,10 +17,7 @@
 [s](https://anakins.straw.page)traw  •  [a](https://bulllseye.atabook.org)tabook
 
 <table>
-  <tr><td>art creds .. i dunno
-  
-  
-  pfp cred cattoonxd</td></tr>
+  <tr><td>art creds .. i dunno</td></tr>
 </table>
 
 </div>
