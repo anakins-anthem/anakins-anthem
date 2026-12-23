@@ -8,9 +8,17 @@
 
 <div align="center">
 
+<table>
+  <tr><td>remy ou dex .. any prns
+    
+   5teen // istj && cykeluvr </td></tr>
+</table>
+
 [s](https://anakins.straw.page)traw  •  [a](https://bulllseye.atabook.org)tabook
 
-art creds i dunno im so sorry
+<table>
+  <tr><td>art creds .. i dunno</td></tr>
+</table>
 
 </div>
 
