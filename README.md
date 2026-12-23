@@ -10,7 +10,7 @@
 
 [s](https://anakins.straw.page)traw  •  [a](https://bulllseye.atabook.org)tabook
 
-art l17932 
+art creds i dunno im so sorry
 
 </div>
 
